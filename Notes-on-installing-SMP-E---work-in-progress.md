@@ -3,11 +3,34 @@ The files in the build were AZWE002.....   manually renamed to
 AZWE001.pax.Z
 AZWE001.readme.txt
 
-sftp to z/OS.  The AZWE001.readme.txt is now in the wrong codepage and needs conversion
+sftp to z/OS. 
+ 
+`sftp> lls    `   
+`AZWE001.pax.Z		AZWE001.readme.txt   `   
+`sftp> put AZWE001.pax.Z    `   
+`Uploading AZWE001.pax.Z to /zaas1/zowe/AZWE001.pax.Z  `   
+`AZWE001.pax.Z                                   100%  622MB   7.6MB/s   01:21`    
+`sftp> put AZWE001.readme.txt   `   
+`Uploading AZWE001.readme.txt to /zaas1/zowe/AZWE001.readme.txt   `   
+`AZWE001.readme.txt                              100% 9301   864.1KB/s   00:00`   
+`sftp>  `   
+
+The AZWE001.readme.txt is now in the wrong codepage and needs conversion.
+exit sftp and open ssh.  cd into the folder where you transferred AZWE001.* files 
 
 `iconv -f ISO8859-1 -t IBM-1047 AZWE001.readme.txt > AZWE001.readme.EBCDIC `
 
 The file AZWE001.readme.EBCDIC contains JCL so this needs copying into a data set member
 
 `tsocmd oget " 'AZWE001.readme.EBCDIC' WINCHJ "`
+
+Edit the data set member.  Comment out/remove the first 216 lines and edit what should now be the first line
+
+`//GIMUNZIP EXEC PGM=GIMUNZIP,REGION=0M,COND=(0,LT) `   
+
+to be 
+
+`//GIMUNZIP JOB PGM=GIMUNZIP`   
+
+    
 
