@@ -58,4 +58,4 @@ repeat for the lines
 `newname="@PREFIX@.ZOWE.AZWE002.F2"/>`
 `newname="@PREFIX@.ZOWE.AZWE002.F4"/>`
 
-
+The F1 contains all of the JCL jobs that need to be tailored and run
