@@ -41,5 +41,21 @@ to be
 
 `//GIMUNZIP JOB PGM=GIMUNZIP`   
 
-    
+Update @zsf_path to be the folder where you unzipped AZWE001.pax.Z into
+
+`// PATH='@zfs_path@/'`
+becomes
+`// PATH='/zaas1/zowe/tmp'`
+
+Update @PREFIX@ to be an HLQ, e.g. ZOE
+
+`newname="@PREFIX@.ZOWE.AZWE002.SMPMCS"/>`
+becomes
+`newname="ZOE.ZOWE.AZWE002.SMPMCS"/>`
+
+repeat for the lines
+`newname="@PREFIX@.ZOWE.AZWE002.F1"/>`
+`newname="@PREFIX@.ZOWE.AZWE002.F2"/>`
+`newname="@PREFIX@.ZOWE.AZWE002.F4"/>`
+
 
