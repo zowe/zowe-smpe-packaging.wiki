@@ -24,6 +24,12 @@ The file AZWE001.readme.EBCDIC contains JCL so this needs copying into a data se
 
 `tsocmd oget " 'AZWE001.readme.EBCDIC' WINCHJ "`
 
+Create a folder to hold the runtimes
+
+`mkdir -p /tmp/usr/lpp/zowe/SMPE'
+
+
+
 Edit the data set member.  Comment out/remove the first 216 lines and edit what should now be the first line
 
 `//GIMUNZIP EXEC PGM=GIMUNZIP,REGION=0M,COND=(0,LT) `   
