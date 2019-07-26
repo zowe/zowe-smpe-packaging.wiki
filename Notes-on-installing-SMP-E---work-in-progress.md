@@ -26,9 +26,12 @@ The file AZWE001.readme.EBCDIC contains JCL so this needs copying into a data se
 
 Create a folder to hold the runtimes
 
-`mkdir -p /tmp/usr/lpp/zowe/SMPE'
+`mkdir -p /tmp/usr/lpp/zowe/SMPE`
 
-
+Create a working folder into which you will unpax the AZWE001.pax.Z, e.g.
+`/zaas1/zowe/tmp`
+and unpax the contents of AZWE001.pax.Z into here
+`pax -rvf ../AZWE001.pax.Z`
 
 Edit the data set member.  Comment out/remove the first 216 lines and edit what should now be the first line
 
