@@ -58,4 +58,15 @@ repeat for the lines
 `newname="@PREFIX@.ZOWE.AZWE002.F2"/>`
 `newname="@PREFIX@.ZOWE.AZWE002.F4"/>`
 
+Submit the job and it will create the SMP/E data sets
+
+`ZOE.ZOWE.AZWE002.F1`  
+`ZOE.ZOWE.AZWE002.F2`  
+`ZOE.ZOWE.AZWE002.F4`  
+`ZOE.ZOWE.AZWE002.SMPMCS`   
+
 The F1 contains all of the JCL jobs that need to be tailored and run
+
+
+
+
